@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assignments</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* Page Layout */
+
+.assignments-container{
+margin-left:230px;
+padding:40px;
+}
+
+.page-title{
+font-size:28px;
+font-weight:600;
+margin-bottom:30px;
+}
+
+/* Assignment Grid */
+
+.assignment-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+/* Assignment Card */
+
+.assignment-card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.08);
+transition:0.3s;
+position:relative;
+}
+
+.assignment-card:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 30px rgba(0,0,0,0.12);
+}
+
+/* Title */
+
+.assignment-title{
+font-size:18px;
+font-weight:600;
+margin-bottom:10px;
+}
+
+/* Course */
+
+.course-name{
+color:#777;
+font-size:14px;
+margin-bottom:10px;
+}
+
+/* Due Date */
+
+.due-date{
+font-size:14px;
+margin-bottom:15px;
+}
+
+/* Status Tags */
+
+.status{
+padding:5px 10px;
+border-radius:20px;
+font-size:12px;
+font-weight:500;
+display:inline-block;
+margin-bottom:15px;
+}
+
+.completed{
+background:#dcfce7;
+color:#15803d;
+}
+
+.pending{
+background:#fef9c3;
+color:#854d0e;
+}
+
+.overdue{
+background:#fee2e2;
+color:#b91c1c;
+}
+
+/* Progress */
+
+.progress-bar{
+height:8px;
+background:#eee;
+border-radius:10px;
+overflow:hidden;
+margin-bottom:15px;
+}
+
+.progress{
+height:100%;
+background:linear-gradient(90deg,#4f46e5,#9333ea);
+}
+
+/* Button */
+
+.submit-btn{
+padding:8px 15px;
+background:linear-gradient(90deg,#4f46e5,#9333ea);
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.submit-btn:hover{
+opacity:0.85;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.assignments-container{
+margin-left:0;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<div class="logo">🎓 Student</div>
+
+<ul class="menu">
+
+<li><a href="index.html">🏠 Dashboard</a></li>
+<li><a href="courses.html">📚 Courses</a></li>
+<li class="active">📝 Assignments</li>
+<li>📊 Attendance</li>
+<li>💬 Messages</li>
+<li>⚙ Settings</li>
+
+</ul>
+
+</div>
+
+
+<!-- ASSIGNMENTS CONTENT -->
+
+<div class="assignments-container">
+
+<h1 class="page-title">My Assignments</h1>
+
+<div class="assignment-grid">
+
+<!-- Assignment 1 -->
+
+<div class="assignment-card">
+
+<div class="assignment-title">DBMS Mini Project</div>
+
+<div class="course-name">Database Management Systems</div>
+
+<div class="due-date">Due: 20 March 2026</div>
+
+<span class="status pending">Pending</span>
+
+<div class="progress-bar">
+<div class="progress" style="width:50%"></div>
+</div>
+
+<button class="submit-btn">Submit</button>
+
+</div>
+
+
+<!-- Assignment 2 -->
+
+<div class="assignment-card">
+
+<div class="assignment-title">Sorting Algorithms Report</div>
+
+<div class="course-name">Data Structures</div>
+
+<div class="due-date">Due: 18 March 2026</div>
+
+<span class="status completed">Completed</span>
+
+<div class="progress-bar">
+<div class="progress" style="width:100%"></div>
+</div>
+
+<button class="submit-btn">View</button>
+
+</div>
+
+
+<!-- Assignment 3 -->
+
+<div class="assignment-card">
+
+<div class="assignment-title">Responsive Website</div>
+
+<div class="course-name">Web Development</div>
+
+<div class="due-date">Due: 15 March 2026</div>
+
+<span class="status overdue">Overdue</span>
+
+<div class="progress-bar">
+<div class="progress" style="width:30%"></div>
+</div>
+
+<button class="submit-btn">Submit</button>
+
+</div>
+
+
+<!-- Assignment 4 -->
+
+<div class="assignment-card">
+
+<div class="assignment-title">Operating System Case Study</div>
+
+<div class="course-name">Operating Systems</div>
+
+<div class="due-date">Due: 25 March 2026</div>
+
+<span class="status pending">Pending</span>
+
+<div class="progress-bar">
+<div class="progress" style="width:20%"></div>
+</div>
+
+<button class="submit-btn">Submit</button>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
